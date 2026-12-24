@@ -100,13 +100,25 @@ For my complete publication history and citation information:
 
 ## 📚 Research Publications & Academic Contributions
 
-### 🎤 Accepted Conference Paper
+### 🎤 Published Conference Paper
 
 - **IEEE 3rd International Conference on Computing, Applications and Systems (COMPAS 2026)**
-  - **Status**: Accepted
+  - **Title**: Explaining Compound-Covariet Degradation in Gait Recognition through Feature-Space Collapse.
+  - **Status**: Published
+  - **Publisher**: IEEE
   - **Venue**: University of Dhaka, Bangladesh
-  - **Date**: October 9–10, 2026
+  - **DOI**: 10.1109/COMPAS72317.2026.11834413
+  - **Date**: 22 December 2026
+  - 
+### 🎤 Published Journal Paper
 
+- **Journal of Applied Geophysics**
+  - **Title**: PG-MDC: A physics-guided monotonic deep classifier for rockburst hazard-state classification from microseismic data.
+  - **Status**: Published
+  - **Publisher**: Elsver
+  - **DOI**: 10.1016/j.jappgeo.2026.106473
+  - **Date**: August 2026
+    
 ### 📝 Journal Manuscripts Under Review
 
 - **IEEE Transactions on Biometrics, Behavior, and Identity Science (IEEE T-BIOM)**
@@ -115,6 +127,8 @@ For my complete publication history and citation information:
 - **Pattern Recognition Letters**
   - **Status**: Under Review
 
+- **Computer Vision and Image Understanding**
+  - **Status**: Under Review
 
 
 ## 🚀 Research & Projects
